@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AbsoluteLayoutModAguiluz.AbsoluteLayoutMod"
+             Title="AbsoluteLayoutMod">
+    <AbsoluteLayout>
+        <Image Source="dotnet_bot.svg"
+           AbsoluteLayout.LayoutBounds="0.5, 0.1, 0.4, 0.15"
+           AbsoluteLayout.LayoutFlags="All" />
+
+        <Label Text="Bienvenido a .NET MAUI De Aguiluz"
+           HorizontalTextAlignment="Center"
+           VerticalTextAlignment="Center"
+           FontSize="Title"
+           AbsoluteLayout.LayoutBounds="0.5, 0.32, 0.8, 0.08"
+           AbsoluteLayout.LayoutFlags="All" />
+
+        <Button Text="Button 1"
+            AbsoluteLayout.LayoutBounds="0.5, 0.5, 0.6, 0.08"
+            AbsoluteLayout.LayoutFlags="All" />
+
+        <Button Text="Button 2"
+            AbsoluteLayout.LayoutBounds="0.5, 0.65, 0.6, 0.08"
+            AbsoluteLayout.LayoutFlags="All" />
+
+        <Button Text="Button 3"
+            AbsoluteLayout.LayoutBounds="0.5, 0.8, 0.6, 0.08"
+            AbsoluteLayout.LayoutFlags="All" />
+
+    </AbsoluteLayout>
+</ContentPage>
